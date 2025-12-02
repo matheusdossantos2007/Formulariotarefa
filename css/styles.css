@@ -1,0 +1,129 @@
+/* reset basico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body{
+    font-family: arial, sans-serif;
+    line-height: 1.6;
+    color: #667eea;
+    background-color: #f5f8ff;
+ 
+}
+ 
+/* main content */
+main {
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 0 2rem;
+}
+/* formulario */
+.formulario-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+ 
+.formulario-section h2{
+    color: #667eea;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+ 
+fieldset {
+    border: 2px double#6c65f1;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+ 
+legend {
+    font-weight: bold;
+    color: #667eea;
+    padding: 0 0.5 rem;
+}
+ 
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #555;
+}
+ 
+input, select, textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.9;
+}
+ 
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #1b2e83;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+ 
+.radio-group, .checkbox-group {
+    display :flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+ 
+}
+ 
+.radio-group input, .checkbox-group input {
+    width: auto;
+    margin-right: 0.5rem;
+    margin-bottom: 0;
+}
+ 
+ 
+ 
+.radio-group label, .checkbox-group label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+ 
+ 
+.botoes {
+    text-align: center;
+    margin-top: 2rem;
+ 
+}
+ 
+button{
+    background: linear-gradient(135deg, #6c65f1 );
+    color: white;
+    padding: 1rem 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 0.1rem;
+    transition: transform 0.2s;
+}
+ 
+button:hover {
+        transform: translatey(-2px);
+ 
+}
+ 
+button[type="reset"] {
+    background:  #6c65f1;
+}
+ 
+/* footer */
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+}
